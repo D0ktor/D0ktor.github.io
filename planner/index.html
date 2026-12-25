@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f3ed"><title>Планер — список задач</title><link rel="stylesheet" href="./style.css"></head>
+<body><main class="planner"><header><div class="logo" aria-hidden="true">✓</div><span>Планер</span><span class="local">Личный список</span></header>
+<section class="intro"><div class="eyebrow">ОРГАНИЗУЙТЕ ДЕНЬ</div><h1>Список задач<span>.</span></h1><p>Все дела в одном месте. Добавляйте задачи и отмечайте выполненные.</p></section>
+<section class="board" aria-label="Управление задачами"><form id="task-form"><label for="task-input">Новая задача</label><div class="input-row"><input id="task-input" placeholder="Например, подготовить презентацию" maxlength="200" required autocomplete="off"><button type="submit">Добавить <span aria-hidden="true">+</span></button></div></form>
+<div class="progress"><div><strong>Прогресс</strong><span id="count">0 из 0</span></div><div class="track" role="progressbar" aria-label="Выполнено задач" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div></div>
+<div class="list-head"><h2>Мои задачи</h2><div class="filters" aria-label="Фильтр задач"><button data-filter="all" aria-pressed="true">Все</button><button data-filter="active" aria-pressed="false">Активные</button><button data-filter="done" aria-pressed="false">Готовые</button></div></div>
+<ul id="tasks"></ul><p id="empty">Пока нет задач. Добавьте первую выше.</p><p id="notice" role="status" aria-live="polite"></p></section>
+<footer>Задачи сохраняются в этом браузере</footer></main><script type="module" src="./app.js"></script></body></html>
+
