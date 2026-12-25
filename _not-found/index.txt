@@ -17,4 +17,4 @@ e:I[484,[],"$d"]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 11:I[6869,[],"IconMark"]
 9:null
-f:[["$","title","0",{"children":"Иван Зиганшин — AI-разработчик · Зиганшин Бюро"}],["$","meta","1",{"name":"description","content":"Портфолио Ивана Зиганшина. Из Югры в Москву. Литературная платформа «Новые Авторы»."}],["$","link","2",{"rel":"icon","href":"/icon.svg?d4c455bef417f5b6","type":"image/svg+xml","sizes":"any"}],["$","$L11","3",{}]]
+f:[["$","title","0",{"children":"ZiganshinDev — Иван Зиганшин, AI-разработчик · Зиганшин Бюро"}],["$","meta","1",{"name":"description","content":"Портфолио Ивана Зиганшина. Из Югры в Москву. Литературная платформа «Новые Авторы»."}],["$","link","2",{"rel":"icon","href":"/icon.svg?d4c455bef417f5b6","type":"image/svg+xml","sizes":"any"}],["$","$L11","3",{}]]
